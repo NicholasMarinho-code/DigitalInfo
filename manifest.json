@@ -1,8 +1,9 @@
 {
-  "name": "InfoTech",
-  "short_name": "InfoTech",
+  "name": "DigitalInfo",
+  "short_name": "DigitalInfo",
   "description": "Serviços locais de assistência digital: PCs, celulares, TVs e documentos.",
-  "start_url": "/index.html",
+  "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0f1724",
   "theme_color": "#3b82f6",

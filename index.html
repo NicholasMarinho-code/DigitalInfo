@@ -3,60 +3,128 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>DigitalTech — Suporte Digital | PCs • Celulares • TVs • Documentos</title>
-  <meta name="description" content="Serviços locais de assistência digital: configuração de PCs, celulares, Smart TVs, criação de currículos, impressão e digitalização." />
+
+  <title>DigitalInfo — Suporte Digital | PCs • Celulares • TVs • Documentos</title>
+
+  <meta
+    name="description"
+    content="Serviços locais de assistência digital: configuração de PCs, celulares, Smart TVs, criação de currículos, impressão e digitalização."
+  />
+
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/png" href="./Images/DigitalInfo.jpg">
   <link rel="manifest" href="manifest.json">
 </head>
+
 <body>
   <div class="container">
-<header>
-  <div class="brand">
-    <div class="logo">
-      <img src="./Images/DigitalInfo.jpg" alt="Logo DigitalInfo">
-    </div>
-    <h1>DigitalInfo</h1>
-  </div>
 
-  <nav id="nav">
-    <a href="#hero">Início</a>
-    <a href="#servicos">Serviços</a>
-    <a href="#contato">Contato</a>
-    <a id="whatsTop" class="cta" href="#">WhatsApp</a>
-  </nav>
+    <header>
+      <div class="brand">
+        <div class="logo">
+          <img src="./Images/DigitalInfo.jpg" alt="Logo DigitalInfo">
+        </div>
+        <h1>DigitalInfo</h1>
+      </div>
 
-  <button id="hamburger" aria-label="Abrir menu">
-    <span></span>
-    <span></span>
-    <span></span>
-  </button>
-</header>
+      <nav id="nav">
+        <a href="#hero">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+        <a id="whatsTop" class="cta" href="#">WhatsApp</a>
+      </nav>
+
+      <button
+        id="hamburger"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
 
     <main>
-      <section class="hero" aria-labelledby="hero-title">
+
+      <section class="hero" id="hero" aria-labelledby="hero-title">
         <div class="hero-left">
-          <h2 id="hero-title">Soluções rápidas e confiáveis pra quem precisa</h2>
-          <p>Atendimento local com paciência e explicação passo a passo. Serviços práticos: configuração de aparelhos, documentos, impressão e suporte digital.</p>
+          <h2 id="hero-title">
+            Soluções rápidas e confiáveis pra quem precisa
+          </h2>
+
+          <p>
+            Atendimento local com paciência e explicação passo a passo.
+            Serviços práticos: configuração de aparelhos, documentos,
+            impressão e suporte digital.
+          </p>
 
           <div class="actions">
             <a class="btn" href="#servicos">Ver serviços</a>
             <a class="btn" href="#precos">Ver preços</a>
           </div>
 
-          <div style="margin-top:12px;color:var(--muted);font-size:13px">Atendo no bairro — sem expor dados pessoais. WhatsApp para agendar.</div>
+          <div
+            style="margin-top:12px;color:var(--muted);font-size:13px"
+          >
+            Atendo no bairro — sem expor dados pessoais.
+            WhatsApp para agendar.
+          </div>
         </div>
 
         <div style="width:320px;max-width:45%;">
           <div class="card">
+
             <h3>Serviço rápido</h3>
-            <div class="small">Atendimento prático para PCs, celulares, Smart TVs e documentos — ideal pra senhorinhas e vizinhos.</div>
+
+            <div class="small">
+              Atendimento prático para PCs, celulares, Smart TVs e documentos
+              — ideal para vizinhos, familiares e pessoas com pouca
+              familiaridade com tecnologia.
+            </div>
 
             <div class="services-list" style="margin-top:12px">
-              <div class="service-item"><div class="icon">💻</div><div><strong>PC</strong><div class="small">Instalação de programas, organização e suporte básico</div></div></div>
-              <div class="service-item"><div class="icon">📱</div><div><strong>Celular</strong><div class="small">Configuração, apps e backup</div></div></div>
-              <div class="service-item"><div class="icon">📺</div><div><strong>TV</strong><div class="small">Sintonização, apps e Wi‑Fi</div></div></div>
-              <div class="service-item"><div class="icon">📄</div><div><strong>Documentos</strong><div class="small">Currículos, formatação e impressão</div></div></div>
+
+              <div class="service-item">
+                <div class="icon">💻</div>
+                <div>
+                  <strong>PC</strong>
+                  <div class="small">
+                    Instalação de programas, organização e suporte básico
+                  </div>
+                </div>
+              </div>
+
+              <div class="service-item">
+                <div class="icon">📱</div>
+                <div>
+                  <strong>Celular</strong>
+                  <div class="small">
+                    Configuração, apps e backup
+                  </div>
+                </div>
+              </div>
+
+              <div class="service-item">
+                <div class="icon">📺</div>
+                <div>
+                  <strong>TV</strong>
+                  <div class="small">
+                    Sintonização, apps e Wi-Fi
+                  </div>
+                </div>
+              </div>
+
+              <div class="service-item">
+                <div class="icon">📄</div>
+                <div>
+                  <strong>Documentos</strong>
+                  <div class="small">
+                    Currículos, formatação e impressão
+                  </div>
+                </div>
+              </div>
+
             </div>
 
           </div>
@@ -64,9 +132,16 @@
       </section>
 
       <section id="servicos" class="grid">
+
         <div class="card">
           <h3>Computadores</h3>
-          <p class="small">Serviços seguros: instalação de programas, organização de arquivos, formatação de documentos e aulas rápidas.</p>
+
+          <p class="small">
+            Serviços seguros: instalação de programas,
+            organização de arquivos, formatação de documentos
+            e aulas rápidas.
+          </p>
+
           <ul class="small" style="margin-top:8px">
             <li>Instalação de programas essenciais</li>
             <li>Organização de pastas e backups</li>
@@ -74,9 +149,15 @@
             <li>Aula rápida de uso</li>
           </ul>
         </div>
+
         <div class="card">
           <h3>Celulares</h3>
-          <p class="small">Configuração inicial, contas Google/Apple, transferência de fotos e instalação de apps.</p>
+
+          <p class="small">
+            Configuração inicial, contas Google/Apple,
+            transferência de fotos e instalação de apps.
+          </p>
+
           <ul class="small" style="margin-top:8px">
             <li>Configuração e contas</li>
             <li>Instalação e organização de apps</li>
@@ -84,54 +165,118 @@
             <li>Aula rápida sobre uso</li>
           </ul>
         </div>
+
         <div class="card">
           <h3>Televisões</h3>
-          <p class="small">Sintonização de canais, instalação de apps em Smart TVs e explicação de uso do controle remoto.</p>
+
+          <p class="small">
+            Sintonização de canais, instalação de apps em Smart TVs
+            e explicação de uso do controle remoto.
+          </p>
+
           <ul class="small" style="margin-top:8px">
             <li>Busca e organização de canais</li>
-            <li>Conexão Wi‑Fi e apps</li>
-            <li>Espelhamento de celular (Chromecast)</li>
+            <li>Conexão Wi-Fi e apps</li>
+            <li>Espelhamento de celular</li>
             <li>Dicas de uso simples</li>
           </ul>
         </div>
 
         <div class="card" style="grid-column:1 / -1;margin-top:6px">
           <h3>Documentos & Impressão</h3>
-          <p class="small">Criação de currículos, formatação de documentos, montagem de PDFs e impressão/digitalização.</p>
+
+          <p class="small">
+            Criação de currículos, formatação de documentos,
+            montagem de PDFs e impressão/digitalização.
+          </p>
+
           <div style="margin-top:8px" class="pricing">
-            <div class="price"><strong>Criação de currículo</strong><div class="small">R$20 — texto + PDF</div></div>
-            <div class="price"><strong>Formatação</strong><div class="small">R$10 — documento (1–3 páginas)</div></div>
-            <div class="price"><strong>Montagem de arquivos</strong><div class="small">R$10 — unir/organizar PDFs</div></div>
-            <div class="price"><strong>Impressão</strong><div class="small">P&B R$1 / Colorida R$2 por página</div></div>
+
+            <div class="price">
+              <strong>Criação de currículo</strong>
+              <div class="small">R$20 — texto + PDF</div>
+            </div>
+
+            <div class="price">
+              <strong>Formatação</strong>
+              <div class="small">R$10 — documento (1–3 páginas)</div>
+            </div>
+
+            <div class="price">
+              <strong>Montagem de arquivos</strong>
+              <div class="small">R$10 — unir/organizar PDFs</div>
+            </div>
+
+            <div class="price">
+              <strong>Impressão</strong>
+              <div class="small">P&B R$1 / Colorida R$2 por página</div>
+            </div>
+
           </div>
         </div>
+
       </section>
 
       <section id="precos" style="margin-top:18px">
+
         <div class="card">
+
           <h3>Tabela simples de preços</h3>
-          <p class="small">Valores médios para serviços rápidos. Preço final combinado antes do serviço.</p>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
-            <div class="price"><strong>Computador</strong><div class="small">R$25 (serviço médio)</div></div>
-            <div class="price"><strong>Celular</strong><div class="small">R$20 (serviço médio)</div></div>
-            <div class="price"><strong>TV</strong><div class="small">R$25 (serviço médio)</div></div>
-            <div class="price"><strong>Documento</strong><div class="small">R$10 (formatação / montagem)</div></div>
+
+          <p class="small">
+            Valores médios para serviços rápidos.
+            Preço final combinado antes do serviço.
+          </p>
+
+          <div
+            style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px"
+          >
+            <div class="price">
+              <strong>Computador</strong>
+              <div class="small">R$25 (serviço médio)</div>
+            </div>
+
+            <div class="price">
+              <strong>Celular</strong>
+              <div class="small">R$20 (serviço médio)</div>
+            </div>
+
+            <div class="price">
+              <strong>TV</strong>
+              <div class="small">R$25 (serviço médio)</div>
+            </div>
+
+            <div class="price">
+              <strong>Documento</strong>
+              <div class="small">R$10 (formatação / montagem)</div>
+            </div>
           </div>
+
         </div>
+
       </section>
 
       <section id="contato" class="contact">
+
         <div class="card">
+
           <h3>Contato & Agendamento</h3>
-          <p class="small">Use o WhatsApp para agendar horário. Você também pode enviar dados básicos do serviço (qual aparelho, o que precisa) — evite enviar senhas ou informações sensíveis.</p>
+
+          <p class="small">
+            Use o WhatsApp para agendar horário.
+            Evite enviar senhas ou informações sensíveis.
+          </p>
 
           <form id="contactForm" onsubmit="return submitForm(event)">
+
             <div class="form-row">
               <label for="name">Seu nome (opcional)</label>
-              <input id="name" placeholder="Ex: Maria" />
+              <input id="name" placeholder="Ex: Maria">
             </div>
+
             <div class="form-row">
               <label for="service">Serviço</label>
+
               <select id="service">
                 <option>Escolha um serviço</option>
                 <option>Configurar Celular</option>
@@ -141,37 +286,85 @@
                 <option>Outro</option>
               </select>
             </div>
+
             <div class="form-row">
               <label for="details">Detalhes (opcional)</label>
-              <textarea id="details" rows="3" placeholder="Ex: Não liga, precisa instalar WhatsApp etc."></textarea>
+
+              <textarea
+                id="details"
+                rows="3"
+                placeholder="Ex: Não liga, precisa instalar WhatsApp etc."
+              ></textarea>
             </div>
-            <div style="display:flex;gap:8px;">
-              <button type="submit" id="butao" class="btn">Enviar via WhatsApp</button>
-              <a class="wa" id="waDirect" href="#" onclick="openWhats(event)">📲 Chamar no WhatsApp</a>
+
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="submit" id="butao" class="btn">
+                Enviar via WhatsApp
+              </button>
+
+              <a
+                class="wa"
+                id="waDirect"
+                href="#"
+                onclick="openWhats(event)"
+              >
+                📲 Chamar no WhatsApp
+              </a>
             </div>
+
           </form>
 
         </div>
 
         <div style="width:260px;max-width:40%">
+
           <div class="card">
+
             <h3>Informações rápidas</h3>
-            <p class="small">Atendimento local. Não peço senhas ou documentos pessoais. Preço combinado antes. Levo paciência para ensinar.</p>
+
+            <p class="small">
+              Atendimento local.
+              Não peço senhas ou documentos pessoais.
+              Preço combinado antes.
+              Atendimento com paciência e explicação clara.
+            </p>
 
             <div style="margin-top:12px">
-              <div class="small"><strong>WhatsApp:</strong></div>
-              <div style="margin-top:6px"><a id="waLink" class="wa" href="https://wa.me/5599999999999?text=Ol%C3%A1%20InfoTech">📲 Chamar DigitalTech</a></div>
+              <div class="small">
+                <strong>WhatsApp:</strong>
+              </div>
+
+              <div style="margin-top:6px">
+                <a
+                  id="waLink"
+                  class="wa"
+                  href="https://wa.me/5511989266015?text=Olá%20DigitalInfo"
+                >
+                  📲 Chamar DigitalInfo
+                </a>
+              </div>
             </div>
+
           </div>
+
         </div>
+
       </section>
 
     </main>
 
     <footer>
-      <div>DigitalTech • Atendimento local • Preços médios mostrados</div>
-      <div style="margin-top:6px;color:var(--muted);font-size:13px">Criado por DigitalTech — Comece pequeno, com segurança.</div>
+      <div>
+        DigitalInfo • Atendimento local • Preços médios mostrados
+      </div>
+
+      <div
+        style="margin-top:6px;color:var(--muted);font-size:13px"
+      >
+        Criado por DigitalInfo — Comece pequeno, com segurança.
+      </div>
     </footer>
+
   </div>
 
   <script src="script.js"></script>
